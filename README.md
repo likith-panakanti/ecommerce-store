@@ -4,7 +4,6 @@ A small full-stack e-commerce app: product catalog with search and filters, a pe
 
 ![Node.js](https://img.shields.io/badge/Node.js-Express-green)
 ![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-yellow)
-[![CI](https://github.com/likith-panakanti/ecommerce-store/actions/workflows/ci.yml/badge.svg)](https://github.com/likith-panakanti/ecommerce-store/actions/workflows/ci.yml)
 
 **Stack:** Node.js, Express, vanilla JavaScript front end. Data is stored in memory, so it resets on restart.
 
